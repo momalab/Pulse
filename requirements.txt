@@ -1,0 +1,10 @@
+datasets
+matplotlib
+numpy
+pandas
+Pillow
+scikit-learn
+scipy
+tifffile
+torch
+tqdm
